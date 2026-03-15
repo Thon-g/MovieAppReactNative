@@ -1,0 +1,46 @@
+# =========================
+# Node / React / React Native
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React build
+build/
+dist/
+
+# React Native build
+android/build/
+android/app/build/
+ios/build/
+
+# =========================
+# Environment
+# =========================
+.env
+
+# =========================
+# Visual Studio / .NET
+# =========================
+.vs/
+bin/
+obj/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Project specific files
+# =========================
+2211110026_PhanMinhThong_Report.docx
+Nhom-Thang-Thong-Binh-BaoCao.docx
+Nhom-Thang-Thong-Binh-Video.mp4
+Fix_loi_crash_app.md
+script.sql
+
+# Folder không cần push
+AdminSeed/
